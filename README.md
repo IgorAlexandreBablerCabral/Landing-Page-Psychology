@@ -3,7 +3,22 @@ Landing page profissional desenvolvida com HTML, CSS e JavaScript puro. O site a
 Visual Example:
 
 Desktop Version:
-https://github.com/user-attachments/assets/c7a1b1f3-8178-4a0a-a2b5-275cf5cf95e3
+
+
+https://github.com/user-attachments/assets/0b2c6384-7d7b-4335-8b10-c335689cd258
+
+
+
+Mobile Version:
+
+
+
+
+https://github.com/user-attachments/assets/0ac2370b-7a05-48be-88ca-82c914584d23
+
+
+
+
 
 
 
