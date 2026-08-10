@@ -1,4 +1,5 @@
-Landing page profissional desenvolvida com HTML, CSS e JavaScript puro. O site apresenta uma experiência imersiva com vídeo de introdução em tela cheia que transiciona para o banner principal, header fixo com degradê verde, galeria de imagens, seção de estatísticas sobre terapia, passo a passo para agendamento, carrossel de depoimentos e chamada para ação com integração ao WhatsApp. Totalmente responsivo para mobile, tablet e desktop.
+Professional landing page built with HTML, CSS, and vanilla JavaScript. The site features an immersive full-screen video intro that transitions into the main banner, a fixed header with a green gradient, image gallery, therapy statistics section, step-by-step appointment guide, testimonials carousel, and a call-to-action with WhatsApp integration. Fully responsive across mobile, tablet, and desktop.
+
 
 Visual Example:
 
