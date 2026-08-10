@@ -6,7 +6,8 @@ Visual Example:
 Desktop Version:
 
 
-https://github.com/user-attachments/assets/0b2c6384-7d7b-4335-8b10-c335689cd258
+<img width="400" height="215" alt="Video Exemplo Desktop" src="https://github.com/user-attachments/assets/1ab4eac7-7c81-48d8-9101-d12fbf6b9744" />
+
 
 
 
