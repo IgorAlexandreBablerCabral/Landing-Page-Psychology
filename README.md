@@ -16,8 +16,8 @@ Mobile Version:
 
 
 
+<img width="400" height="215" alt="Exemplo Funcionamento Mobile (1)" src="https://github.com/user-attachments/assets/61cdbaee-432e-41c1-85c6-3cc4fbe41a80" />
 
-<img width="400" height="215" alt="Exemplo Funcionamento Mobile" src="https://github.com/user-attachments/assets/35978fb2-de2a-4d1d-b185-dfaea6f7c4b9" />
 
 
 
